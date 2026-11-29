@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sunday Meeting</title>
-<meta name="description" content="A floating co-pilot for meetings, interviews and calls on your Mac. Runs on your device with your own Claude API key.">
+<meta name="description" content="A floating co-pilot for meetings, interviews and calls on your Mac. Runs on your device. No API key needed.">
 <style>
   :root { --bg:#f6f4ef; --card:#ffffff; --text:#1b1d1c; --muted:#5f6763; --line:#e3dfd6; --accent:#1f8a57; --accent-ink:#ffffff; --soft:#e9f5ee; }
   @media (prefers-color-scheme: dark) { :root { --bg:#111514; --card:#191e1c; --text:#eef2ef; --muted:#9aa5a0; --line:#28302d; --accent:#5fd699; --accent-ink:#0c1a13; --soft:#16261e; } }
@@ -56,7 +56,7 @@
   </form>
   <p class="dlmsg" id="dlMsg" role="status"></p>
   <p class="req"><b>You need your personal code from Adeeb:</b> type it above to download, and again the first time you open the app. On Mac you also enter the download password when the file opens.</p>
-  <p class="req">Version 0.5.2 · personal code needed · <b>Mac:</b> Apple Silicon · <b>Windows:</b> 64-bit, a test version — tell Adeeb how it goes · your own Claude API key on either.</p>
+  <p class="req">Version 0.5.2 · personal code needed · <b>Mac:</b> Apple Silicon · <b>Windows:</b> 64-bit, a test version — tell Adeeb how it goes · no API key needed.</p>
 
   <h2>What it does</h2>
   <div class="grid">
@@ -72,7 +72,7 @@
   <h2>Before you start</h2>
   <ul>
     <li><b>A Mac with Apple Silicon, or a 64-bit Windows PC.</b> On Mac, click the Apple menu then <b>About This Mac</b>; if the Chip line says Apple M1, M2, M3 or later it will work (Intel Macs are not supported). Windows 10 or 11 works too, as a test version that is still being tried out.</li>
-    <li><b>A Claude API key with credits.</b> Go to <a href="https://console.anthropic.com/">console.anthropic.com</a>, sign in, add a few dollars of credit under Billing, then open <b>API Keys</b> and click <b>Create Key</b>. Copy the key; you will paste it into the app once.</li>
+    <li><b>No API key needed.</b> Claude access is included with your personal code, up to a daily allowance that resets at midnight UTC. If you have your own Claude API key you can add it in Settings instead, and the allowance no longer applies.</li>
     <li><b>A personal activation code.</b> Ask Adeeb for one. It looks like XXXX-XXXX-XXXX, is yours alone, and works on up to two of your own computers. Please do not share it.</li>
     <li><b>Headphones, if you can.</b> With speakers on, your microphone also hears the other person. The app filters that out, but headphones give the cleanest transcript.</li>
   </ul>
@@ -84,8 +84,7 @@
     <li><b>Copy it to Applications.</b> A window opens showing Sunday Meeting and an Applications folder. Drag <b>Sunday Meeting</b> onto <b>Applications</b>. Then eject the Sunday Meeting disk in Finder.</li>
     <li><b>Open it once.</b> Open your Applications folder and double-click <b>Sunday Meeting</b>. macOS shows "Sunday Meeting Not Opened". This is expected: it is an independent app that Apple has not reviewed. Click <b>Done</b>.</li>
     <li><b>Allow it.</b> Open <b>System Settings</b>, go to <b>Privacy &amp; Security</b> and scroll down to the Security section. Next to "Sunday Meeting was blocked", click <b>Open Anyway</b>, confirm with your password or Touch ID, then click <b>Open Anyway</b> again. You only do this once.</li>
-    <li><b>Add your key.</b> On the welcome screen, paste your Claude API key and save. It is stored only on your Mac.</li>
-    <li><b>Activate.</b> In the floating bar, type your personal code under <b>Activate Sunday Meeting</b>, tick <b>I agree to the terms of use</b> (click <b>Read them</b> to see them) and click <b>Activate</b>. You need to be online for this step. After that the app works offline for up to five days at a time and renews itself whenever it is online.</li>
+    <li><b>Activate.</b> In the floating bar, type your personal code under <b>Activate Sunday Meeting</b>, tick <b>I agree to the terms of use</b> (click <b>Read them</b> to see them) and click <b>Activate</b>. You need to be online for this step. After that, transcription keeps working offline for up to two days at a time; answers need an internet connection.</li>
     <li><b>Find the window.</b> Sunday Meeting is a small bar floating near the top of your screen. It has no Dock icon. Press <b>Cmd + \</b> to hide or show it, and use <b>Menu → Quit Sunday Meeting</b> to quit. If anything is missing, a <b>Setup</b> checklist appears in the window with a button for each fix.</li>
     <li><b>Allow the microphone.</b> Press <b>Start</b>. When macOS asks for the microphone, click <b>Allow</b>.</li>
     <li><b>Allow call audio.</b> macOS then asks for Screen &amp; System Audio Recording, which is how the app hears the other person. Click <b>Open System Settings</b> and switch <b>Sunday Meeting</b> on. Quit the app from <b>Menu</b> and open it again.</li>
@@ -97,29 +96,29 @@
   <ol>
     <li><b>Download.</b> Type your code above and click <b>Download for Windows</b>. You get <b>Sunday-Meeting-0.5.2-x64.exe</b> — no separate download password on Windows; your code is the key.</li>
     <li><b>Run the installer.</b> Double-click the file. Windows SmartScreen says "Windows protected your PC" because the app is independent and not yet widely known. Click <b>More info</b>, then <b>Run anyway</b>, and follow the installer.</li>
-    <li><b>Add your key and activate.</b> Open Sunday Meeting, paste your Claude API key, then type your personal code and tick the terms to activate. You need to be online once for this.</li>
+    <li><b>Activate.</b> Open Sunday Meeting, type your personal code and tick the terms to activate. You need to be online for this. No API key is needed.</li>
     <li><b>Allow the microphone</b> when Windows asks, and press <b>Start</b>. The other person's audio is captured from your PC's own sound, so keep the call playing through your computer.</li>
   </ol>
 
   <h2>Using it</h2>
   <ol>
     <li><b>Pick a mode</b> from the dropdown: General meeting, Job interview, Viva, Sales or client call, or Lecture or class.</li>
-    <li><b>Make it yours.</b> Open <b>Menu → Modes and settings</b>, pick the mode, and replace the "About me (edit this)" line with your own details, or attach your resume, report or slides. Keep documents short; everything in a mode is sent with each request and uses your credits.</li>
+    <li><b>Make it yours.</b> Open <b>Menu → Modes and settings</b>, pick the mode, and replace the "About me (edit this)" line with your own details, or attach your resume, report or slides. Keep documents short; everything in a mode is sent with each request and uses up your daily allowance faster.</li>
     <li><b>Press Start</b> when the meeting begins and <b>End</b> when it finishes. The meeting is saved to History on your Mac.</li>
     <li><b>Say</b> (or <b>Control + Return</b> from any app): what to say right now. <b>Camera</b> (or <b>Control + Shift + Return</b>): the same, plus a screenshot of your screen. <b>Cmd + Shift + \</b> switches to a compact window that shows only what to say. <b>Type a question</b> and press Return to ask anything about the conversation.</li>
   </ol>
 
   <h2>Updating</h2>
-  <p>Download the new version, drag it to Applications and choose <b>Replace</b>. Your key, modes and history are kept. Coming from 0.4.0 or earlier, the app will ask for your personal code once. If the other person stops being heard after an update, go to System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording, switch Sunday Meeting off and on again, then reopen the app.</p>
+  <p>Download the new version, drag it to Applications and choose <b>Replace</b>. Your modes and history are kept. Coming from 0.4.0 or earlier, the app will ask for your personal code once. If the other person stops being heard after an update, go to System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording, switch Sunday Meeting off and on again, then reopen the app.</p>
 
   <h2>Your data stays on your Mac</h2>
   <div class="grid">
-    <div class="card"><b>Stored locally</b><span>Your API key, modes, documents and meeting history are saved only on your device.</span></div>
+    <div class="card"><b>Stored locally</b><span>Your modes, documents and meeting history are saved only on your device. So is your own API key, if you add one.</span></div>
     <div class="card"><b>Transcribed locally</b><span>Audio never leaves your Mac. Speech is turned into text on-device.</span></div>
-    <div class="card"><b>What is sent</b><span>Only transcript text and your mode notes go to the Claude API, using your own key, when you ask for something.</span></div>
+    <div class="card"><b>What is sent</b><span>Only transcript text and your mode notes are sent, when you ask for something. They go to Claude through the Sunday Meeting server, which passes them on and does not store them. With your own key they go to Claude directly.</span></div>
   </div>
 
-  <p class="req"><b>Activation check.</b> To confirm your code, the app sends the code and a scrambled ID of your computer to the Sunday Meeting licence server. No audio, transcripts, notes or API keys are sent there. To move to a new computer, open <b>Menu → Modes and settings → Settings</b> and click <b>Remove from this computer</b> on the old one first.</p>
+  <p class="req"><b>Activation check.</b> To confirm your code, the app sends the code and a scrambled ID of your computer to the Sunday Meeting licence server. No audio is ever sent there, and nothing you send for an answer is stored there; it keeps only a count of how much each code has used. To move to a new computer, open <b>Menu → Modes and settings → Settings</b> and click <b>Remove from this computer</b> on the old one first.</p>
 
   <footer>Made by Adeeb. Sunday Meeting is an independent project. Tell the people you are meeting with if you record or transcribe them; the rules on this differ by place.</footer>
 </main>
